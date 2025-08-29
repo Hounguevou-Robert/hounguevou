@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    
+</head>
+<body>
+<a href="frelence.html" class="retour"> <--Retour </a>
+    <!-- <p><input class=" reche" type="text" id="recherche" name="Username  " placeholder=" 🔍🔍Recherche 🔍🔍" required></p> -->
+    <h2 class="hi"><u>Formulaire à remplir 👇</u></h2>
+
+   <div id="myModal" class="contener">
+       <!-- <span id="closeModal" style="cursor: pointer;">&times;
+
+        </span>-->
+        <form id="form">
+            
+          <div> Nom :  </div>
+           <div> <input class="bo" type="text" id="Nom" name="Username" placeholder=" Entrer votre nom en majiscule"  required></div>
+           <div> Prenoms :</div>
+             <div><input class="bo" type="text" id="Prenoms" name="Username" placeholder="Entrer vos prenoms en Ordre" required></div>
+         <div> Date de naissance :  </div> 
+          <div><input class="bo"type="date"  id="Date de naissance"  required ></div>
+          <div>Téléphone :</div> 
+            <div><input class="bo" type="tel" id="telephone" placeholder=" +000 00 000 000 00" required> </div> 
+          <div> Fonctions  :</div>
+           <div><input class="bo" type="text" id="Fonctions" name="Username" placeholder="Entrer votre profection" required></div>
+           <!-- <p> Salaire mensuel :<input class="bo" type="number" id="Salaire" name="Username" placeholder="0000000 FCFA" required></p> -->
+          <div> Email : </div>
+          <div> <input class="bo" type="email" id="Email"  placeholder=" xwyz@gmail.com" required></div>
+           <div>Sexe :</div>
+            <p ><input class="rad" type="radio" id="sexe" name="choice" required>  Masculin      
+            <input class="rad" type="radio" id="sexe" name="choice" required > Féminin </p>
+          <div>Nationalité :</div> 
+           <div><select name="choixOS" id="nationalité" required> 
+            <option value="">Algérie</option>
+            <option value="">Bénin</option>
+            <option value="">Burkina Faso</option>
+            <option value="">Gabon</option>
+            <option value="">Ghana</option>
+            <option value="">Niger</option>
+            <option value="">Nigéria</option>
+            <option value="">Cameroun</option>
+            <option value="">Maroc</option>
+            <option value="">Sénegale</option>
+
+            
+           </select></div> 
+            <div> Créer votre mot de passe de connexion :</div>
+           <div><input class="bo" type="password" id="password" > </div> 
+           <div> Confirmer votre mot passe : </div>
+           <div><input class="bo" type="password" id="ConfirmPassword" >  </div> 
+          <div><p> <button class="bout" type="submit" >Soumettre</button>
+            <button class="bout1" type="reset" >Effacer</button></p></div> 
+
+          </h2>
+        
+         </form>
+          <p> <div class="bas"> veuillez inserer les informations exactes . <br>
+            Si vous avez se problème pour l'inscription ,veuillez nous contacter : <br>
+           Email: <a href="hounguevourobert9@gmail.com">freelancers@gmail.com</a> <br>
+           Whasapt : <a href="https://wa.me/2290153433520"> <img class="whasapt" src="f5de4dd481fae5ba014b4a736d5ce0c8.jpg" alt="whasapt"></a>
+          </div></p>
+        </div>
+        <footer></footer>
+          <script> 
+
+/*var name = prompt("Comment-appel tu ?");
+document.write( name);*/
+
+/*document.getElementById('openModal').onclick=function(){
+
+    document.getElementById('myModal').style.display='block';
+};*/
+
+/*document.getElementById('closeModal').onclick=function(){
+    document.getElementById('myModal').style.display='none';
+};*/
+
+/*document.getElementById('form').onsubmit=function(event){
+    event.preventDefault();
+    alert("Les données ont été soumise ! ");
+
+    window.location.href="création.html";
+
+    /*document.getElementById('Formulaire.html').style.display='none';*/
+//};
+
+/*window.onclick=function(event){
+    const modal = document.getElementById('myModal');
+    if (event.target===modal){
+        modal.style.display='none';
+    }
+};*/
+
+
+document.getElementById("form").onsubmit=async(event)=>{
+        event.preventDefault();
+        const Nom=document.getElementById("Nom").value ;
+        const Prenom=document.getElementById("Prenoms").value;
+        const Date =document.getElementById("Date de naissance").value;
+        const fonction=document.getElementById("Fonctions").value;
+        
+        const Email=document.getElementById("Email").value ;
+        const Sexe=document.getElementById("sexe").value;
+        // const Salaire =document.getElementById("Salaire").value;
+        const Nationalité=document.getElementById("nationalité").value;
+        
+        const Téléphone=document.getElementById("telephone").value ;
+
+
+        const motpass = document.getElementById('password').value;
+        const motpass2 = document.getElementById('ConfirmPassword').value
+
+
+        const formulaireData={
+            Nom:Nom,
+            Prenom:Prenom,
+            Date:Date,
+            fonction:fonction,
+            Email:Email,
+            Sexe:Sexe,
+            // Salaire:Salaire,
+            Nationalité:Nationalité,
+            Téléphone:Téléphone
+
+        };
+
+        localStorage.setItem("formulaireDta" , JSON.stringify(formulaireData));
+         
+        if (motpass===motpass2){
+          alert(" Inscription reussie ,félicitation ! ");
+          window.location.href="Connection.html";}
+        else{
+        alert(" veuillez vérifier votre Mot de passe  ! ");
+        window.location.href='Inscription.html';
+        }
+        
+    };
+    
+
+          </script>
+    
+</body>
+<style>
+    body{
+    
+    margin: auto;
+    width: 600px;
+    text-align: center;
+    color: rgb(31, 31, 233);
+
+    /* background-color: #900; */
+}
+
+.bo {
+    border-radius: 5px;
+    width: 350px;
+    height: 30px;
+    margin-bottom: 10px;
+    margin-top: 10px;
+    border-color: rgb(31, 31, 233) ;
+
+}
+.rad {
+ height: 25px;
+ width: 25px;
+    margin-bottom: 10px;
+    margin-top: 10px;
+    text-align: center;
+    color: blue;
+}
+select{
+    border-radius: 5px;
+    width: 350px;
+    height: 40px;
+    margin-bottom: 10px;
+    margin-top: 10px;
+    border-color: rgb(31, 31, 233) ;
+}
+button.bout{
+    border-radius: 5px;
+    width: 200px;
+    height: 50px;
+    background-color:rgb(34, 91, 248);
+    position: absolute;
+    font-size: 22px;
+    font-style: normal;
+    font-weight: bolder;
+   left: 100px; 
+}
+button.bout1{
+    border-radius: 5px;
+    width: 200px;
+    height: 50px;
+    background-color: red;
+    position: absolute;
+    font-size: 22px;
+    font-style: normal;
+    font-weight: bolder;
+
+   left: 310px; 
+
+}
+.bas {
+    margin-top: 100px;
+} 
+.hi{
+    background-color: blanchedalmond;
+    color: #900;
+    font-size: 36px;
+}
+.retour {
+    position: relative;
+    right: 120px;
+    color: rgb(31, 31, 233);
+    border: solid 2px  rgb(31, 31, 233);
+    border-radius: 5px;
+    font-size: 26px;
+    text-decoration: none;
+}
+.whasapt{
+    width: 40px;
+    height: 35px;
+}
+
+
+</style>
+
+</html>

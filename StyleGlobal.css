@@ -1,0 +1,374 @@
+ body{
+            font-family: Arial, sans-serif;
+            /* margin: 0;
+            padding: 0; */
+            background: #fff;
+            color: #333;
+            text-align: center;
+        }
+
+         .voila{
+        
+             text-align: left; 
+            background-color:#b30000;
+            font-size: 16px;
+
+             border-radius: 15px; 
+             border-left:solid 10px wheat;
+             border-right: solid 10px wheat;
+             color: wheat;
+
+        
+         }
+         
+.logo{
+    animation: rotation 5s infinite; 
+}
+
+
+       @keyframes rotation {
+    0%{
+        transform: rotateY(0deg);
+    }
+    50%{
+        transform: rotateY(180deg);
+    }
+    100%{
+    
+       transform: rotateY(360deg); 
+    
+    }
+}
+
+     .photo{
+         text-align: center; 
+      border-radius: 50%;
+      margin: auto;
+      width: 200px; 
+      /* margin-left: 50px; */
+      border: solid 5px #900;
+        }
+        .img1{
+            border-radius: 15px;
+            position: relative;
+            animation: deplacement 25s infinite;
+            text-align: center;
+        }
+        
+        .descrip{
+            padding: 20px 20px ;
+            font-size: 16px;
+            font-style: normal;
+            text-align: center;
+            
+        }
+       
+
+        h3{
+            font-size: 30px;
+            text-align: center;
+        }
+        h1{
+            /* font-size: 45px; */
+            color:#900;
+            /* margin-left: 350px; */
+        }
+        .voici{
+            font-size: 40px;
+            color:blue;
+            text-align: center;
+        }
+        .inspei{
+            font-size: 80px;
+            color:rgb(2, 41, 49);
+            font-style: normal;
+            font-weight: 900;
+            font-family: algerian;
+        }
+        .img2{
+            float: left;
+            margin-right: 5px;
+            border-top-right-radius: 10px;
+            width: 150px;
+            height: 100px;
+            text-align: center;
+        }
+        .comple{
+            border: 5px solid rebeccapurple;
+            border-radius: 10px;
+            text-align: center;
+        }
+        .img3{
+            /* margin-left: 5px;
+            text-indent: 0; */
+            /* margin-right: 5px;  */
+             position: relative; 
+            animation: deplacement 8s infinite;
+            text-align: center;
+            margin: auto;
+            width: 900px;
+        }
+        @keyframes deplacement {
+            0%{
+                top: 50px;   
+            }
+            
+            100%{
+                top: 0;
+            }
+        }
+        .video1{
+            /* margin-left: 5px; */
+            /* text-indent: 0; */
+            /* margin-right: 5px; */
+            border-radius: 15px;
+            text-align: center;
+            margin: auto;
+            width: 1000px;
+        }
+        .tete{
+            border-color: red;
+            border-radius: 50px;
+            background-color:bisque ;
+            border: 3px solid red;
+            color:magenta;
+            padding: 15px; 
+             margin-right: 0px;
+            margin-left: 0px; 
+            margin-bottom: 10px;
+            margin-top: 20px;
+            text-align: center;
+        }
+        .tete1{
+            margin-bottom: 10px;
+            font-size: 13px;
+            text-align: center;
+        }
+        video{
+            border-radius: 15px;
+            text-align: center;
+            margin: auto;
+            width: 1000px;
+        }
+
+
+      .general{
+         /* margin-left: 300px; */
+    /* text-indent: 10px; */
+   text-align: center;
+        /* margin-right: 300px; */
+        /* flex: 1; */
+        /* padding: 20px; */
+        
+     } 
+     div{
+            padding: 20px 20px ;
+            font-size: 20px;
+            font-style: normal;
+            font-weight: bold;
+            text-align: center;
+     }
+     br{
+        margin-bottom: 40px;
+        padding-bottom: 40px;
+     }
+     .robe{
+        color: whitesmoke;
+         text-align: center;
+         padding: 20px 20px ;
+            font-size: 20px;
+            font-style: normal;
+            font-weight: bold;
+            text-decoration: underline;
+     }
+
+        .header {
+             /* background-image: url('1747167178663.jpg');
+            background-size: cover;
+             background-position: center;  */
+            height: 47vh; 
+             display: flex;  
+             justify-content: center;  
+             align-items: center;   
+            color: #fff;
+            background-color: #900;
+        text-align: center;
+        }
+        .header.logo {
+            width: 80px;
+            margin-bottom: 10px;
+            
+        }
+        .logo{
+           border-radius: 50%;
+           width: 250px;
+           height: 350px;
+
+        }
+        .contact {
+            text-align: center;
+            padding: 40px 20px ;
+        }
+        .contact h2 {
+            color: #b30000;
+            margin-bottom: 10px;
+        }
+        .form-group {
+            margin: 15px auto;
+            max-width: 400px;
+            text-align: left;
+        }
+        .form-group label{
+         display: block;
+         margin-bottom: 5px;
+         font-weight: bold;
+         color: #b30000;
+        }
+        .form-group input{
+          width: 300px;
+          padding: 10px;
+          border: 2px solid #b30000;
+          border-radius: 5px;
+          border-top: none;
+          border-left: none;
+        }
+        .btn {
+            background: #b30000;
+            color: #fff;
+            border: none;
+            padding: 12px 20px;
+            margin-top: 15px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        .btn:hover{
+            background: #900;
+        }
+        .footer  {
+            background: #b30000;
+            color: #fff;
+            text-align: center;
+            padding: 20px;
+        }
+        .footer a {
+            color: #fff;
+            text-decoration: none;
+        }
+        .socials {
+            margin: 10px 0;
+        }
+        .socials img {
+            width: 25px;
+            margin: 0 8px;
+            vertical-align: middle;
+        }
+        .copyright{
+            margin-top: 10px;
+            font-size: 14px;
+        }
+        .tp{
+            color: blue;
+        }
+         .frejus{
+              display: flex;
+         flex-direction: column;
+         text-align: center;
+        } 
+
+
+    .freelence{
+        color:wheat;
+        background-color: #b30000;
+        border-radius: 15px;
+        margin-bottom: 40px;
+        font-size: 16px;
+        border-right: solid 10px wheat;
+        border-left: solid 10px wheat;
+    }
+    .uns{
+        text-align: center; 
+            /* background-color:#b30000; */
+            font-size: 16px;
+
+             /* border-radius: 15px;  */
+             /* border-left:solid 10px wheat; */
+             /* border-right: solid 10px wheat; */
+             color: wheat;
+             /* margin-left: 10px; */
+    }
+    .uns.br{
+        margin-bottom: 20px;
+    }
+    .unst{
+          background-color:#b30000; 
+         border-radius: 15px;  
+         border-left:solid 10px wheat;
+         border-right: solid 10px wheat; 
+              color: wheat;  
+    }
+    .ins{
+       background-color:#b30000; 
+         border-radius: 15px;  
+         border-left:solid 10px wheat;
+         border-right: solid 10px wheat; 
+              color: wheat;
+              margin-top: 50px;  
+              
+    }
+    .ins1{
+      font-size: 16px;
+    }
+    .freelence img {
+        width: 300px;
+        height: 250px;
+        border-color: #900;
+        border-radius: 25px;
+    }
+    .freelence a{
+        width: 400px;
+        height: 50px;
+        font-size: 22px;
+        color: #900;
+        font-weight: bolder;
+        background-color: wheat;
+        border-radius: 10px;
+        border: solid 5px black;
+    }
+
+            @media screen and (max-width : 996px) {
+            .video1{
+                width: 310px;
+            }
+            video{
+                width: 310px;
+            }
+            .img3{
+              width: 310px;
+            }
+            .uns{
+                text-decoration: left;
+            }
+            .img2{
+            height: 65px;
+            border-radius: 10px;
+            }
+            .inspei{
+               font-size: 25px; 
+            }
+            .tete{
+                padding: 5px;
+                font-size: 10px;
+            }
+            .logo{
+                width: 70px;
+                height: 150px;
+            }
+            .tete1{
+                font-size: 8px;
+            }
+            .header{
+                height: 30vh;
+            }
+        }
+        
