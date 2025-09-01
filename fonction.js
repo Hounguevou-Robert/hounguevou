@@ -1,11 +1,9 @@
 document.getElementById("contactForm").addEventListener("submit", function(e){
     //recuperation des valeurs
-    let params = {
-        entreprise:
-        document.getElementById("entreprise").value ,
-        email:
-        document.getElementById("email").value ,
-    };
+    
+      let  entreprise = document.getElementById("entreprise").value ;
+      let  email = document.getElementById("email").value ;
+    
 
     if(entreprise && email){
        alert( "Merci "+entreprise+"✅Message envoyé avec succès !"); 

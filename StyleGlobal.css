@@ -21,6 +21,10 @@
         
          }
          
+         li{
+            list-style :circle;
+           
+         }
 .logo{
     animation: rotation 5s infinite; 
 }
@@ -296,6 +300,7 @@
              /* border-right: solid 10px wheat; */
              color: wheat;
              /* margin-left: 10px; */
+            
     }
     .uns.br{
         margin-bottom: 20px;
@@ -314,10 +319,11 @@
          border-right: solid 10px wheat; 
               color: wheat;
               margin-top: 50px;  
-              
+             
     }
     .ins1{
       font-size: 16px;
+      
     }
     .freelence img {
         width: 300px;
